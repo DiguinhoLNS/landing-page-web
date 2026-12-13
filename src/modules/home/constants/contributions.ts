@@ -47,6 +47,18 @@ const contributions = [
         company: 'no mesmo',
         backgroundColor: 'bg-company-hwm-variant',
     },
+    {
+        title: 'Portal Tela',
+        description: 'Portal de notícias e plataforma de gerenciamento de conteúdo.',
+        company: 'no mesmo',
+        backgroundColor: 'bg-company-tela',
+    },
+    {
+        title: 'São Paulo à Frente',
+        description: 'confidencial',
+        company: 'freelance',
+        backgroundColor: 'bg-company-spaf',
+    },
 ]
 
 export default contributions
