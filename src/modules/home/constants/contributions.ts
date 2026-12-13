@@ -19,7 +19,7 @@ const contributions = [
     },
     {
         title: 'Grupo SBS',
-        description: 'Sistemas de acesso, aplicação de facilities e controle de ponto.',
+        description: 'Ecossistema de acesso, aplicação de facilities e controle de ponto.',
         company: 'alta soluções',
         backgroundColor: 'bg-company-sbs',
     },
@@ -31,7 +31,7 @@ const contributions = [
     },
     {
         title: 'UX Group',
-        description: 'Aplicações de roteirização para motoristas e acompanhamento de entregas em tempo real para last mile.',
+        description: 'Aplicações de roteirização para motoristas e acompanhamento de entregas em tempo real para first e last mile.',
         company: 'alta soluções',
         backgroundColor: 'bg-company-ux',
     },
