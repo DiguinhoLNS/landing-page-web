@@ -19,7 +19,7 @@ const contributions = [
     },
     {
         title: 'Grupo SBS',
-        description: 'Sistemas de acesso, aplicação de facilities e controle de ponto.',
+        description: 'Ecossistema de acesso, aplicação de facilities e controle de ponto.',
         company: 'alta soluções',
         backgroundColor: 'bg-company-sbs',
     },
@@ -31,7 +31,7 @@ const contributions = [
     },
     {
         title: 'UX Group',
-        description: 'Aplicações de roteirização para motoristas e acompanhamento de entregas em tempo real para last mile.',
+        description: 'Aplicações de roteirização para motoristas e acompanhamento de entregas em tempo real para first e last mile.',
         company: 'alta soluções',
         backgroundColor: 'bg-company-ux',
     },
@@ -46,6 +46,18 @@ const contributions = [
         description: 'Plataformas de ensino e aprendizagem para residentes e revalidantes.',
         company: 'no mesmo',
         backgroundColor: 'bg-company-hwm-variant',
+    },
+    {
+        title: 'Portal Tela',
+        description: 'Portal de notícias e plataforma de gerenciamento de conteúdo.',
+        company: 'no mesmo',
+        backgroundColor: 'bg-company-tela',
+    },
+    {
+        title: 'São Paulo à Frente',
+        description: 'confidencial',
+        company: 'freelance',
+        backgroundColor: 'bg-company-spaf',
     },
 ]
 
