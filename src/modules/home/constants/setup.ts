@@ -56,7 +56,7 @@ const setup: Record<'game' | 'work', ISetupItem[]> = {
         {
             icon: 'keyboard',
             label: 'Teclado',
-            text: 'HyperX Alloy Origins'
+            text: 'Logitech G Pro X TKL'
         },
         {
             icon: 'sports_esports',
